@@ -131,7 +131,7 @@ export function AppSidebar() {
 
   return (
     <aside
-      className={`${collapsed ? "w-14" : "w-52"
+      className={`${collapsed ? "w-14" : "w-60"
         } bg-sidebar text-sidebar-foreground flex flex-col border-r border-sidebar-border transition-all duration-200 shrink-0 h-screen sticky top-0`}
     >
       {/* Logo */}
